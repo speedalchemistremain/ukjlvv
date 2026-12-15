@@ -1,0 +1,38 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Backend (Python)
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+backend/runtime/
+# Root .env: docker compose's variable file (holds CLAUDE_CODE_OAUTH_TOKEN)
+/.env
+backend/.pytest_cache/
+backend/.dockerignore.local
+
+# Frontend (Node/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env
+frontend/*.local
+
+
+
+# Local dev-server logs — unbounded, no reason to be in history (and a
+# future source of leaked tracebacks/request data if debug logging is ever
+# added). Was previously tracked by accident.
+*_dev.log
+*_dev_err.log
+
+# Local tool settings
+.claude/
